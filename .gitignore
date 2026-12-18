@@ -1,0 +1,37 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Dataset images
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Model weights
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Cache and temporary files
+__pycache__/
+.ov_onbellek/
+*.pyc
+*.log
+kernel.errors.txt
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Archives
+*.zip
+*.rar
+*.7z

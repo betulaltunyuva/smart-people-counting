@@ -1,0 +1,25 @@
+description: Ultralytics best model trained on /content/People-Counting-1/data.yaml
+author: Ultralytics
+date: "2026-12-14T21:26:33.741484+03:00"
+version: "8.4.237"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 960
+- 960
+names:
+  0: person
+args:
+  data: null
+  batch: 1
+  fraction: 1.0
+  quantize: null
+  nms: null
+  embed: null
+  dynamic: false
+channels: 3
+end2end: false
